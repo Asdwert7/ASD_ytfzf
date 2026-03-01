@@ -1,1 +1,1 @@
-LINE=branch2-3
+LINE=merged(branch1-3+branch2-3)
